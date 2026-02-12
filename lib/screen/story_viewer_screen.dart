@@ -51,7 +51,7 @@ class _StoryViewerScreenState extends State<StoryViewerScreen>
 
   bool get isLastStory => storyIndex >= group.stories.length - 1;
 
-  bool get isLastUser => userIndex >= group.stories.length - 1;
+  bool get isLastUser => userIndex >= widget.groups.length - 1;
 
   void _startTimer() {
     progress
