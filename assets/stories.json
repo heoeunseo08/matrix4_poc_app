@@ -1,0 +1,64 @@
+{
+  "stories": [
+    {
+      "id": 1,
+      "user": {
+        "id": 1,
+        "username": "evolving.ai",
+        "profileImageUrl": "https://camo.githubusercontent.com/5e45bc648dba68520ce949a53690af6bcef2880f84a1d46cbb1636649afd6d84/68747470733a2f2f796176757a63656c696b65722e6769746875622e696f2f73616d706c652d696d616765732f696d6167652d313032312e6a7067"
+      },
+      "imageUrl": "https://images.all-free-download.com/images/thumbjpg/iphone_6_sample_photo_566464.jpg",
+      "caption": "HERE'S WHAT HAPPENED IN\nAI OVER THE LAST 7 DAYS",
+      "createdAt": "2026-02-10T00:00:00.000Z",
+      "durationSeconds": 5
+    },
+    {
+      "id": 2,
+      "user": {
+        "id": 1,
+        "username": "evolving.ai",
+        "profileImageUrl": "https://camo.githubusercontent.com/5e45bc648dba68520ce949a53690af6bcef2880f84a1d46cbb1636649afd6d84/68747470733a2f2f796176757a63656c696b65722e6769746875622e696f2f73616d706c652d696d616765732f696d6167652d313032312e6a7067"
+      },
+      "imageUrl": "",
+      "caption": "AI IS MOVING FASTER THAN\nEVER - HERE'S THE BIGGEST\nNEWS OF THE LAST 7 DAYS",
+      "createdAt": "2026-02-10T01:00:00.000Z",
+      "durationSeconds": 5
+    },
+    {
+      "id": 3,
+      "user": {
+        "id": 2,
+        "username": "longblack.co",
+        "profileImageUrl": ""
+      },
+      "imageUrl": "https://www.ricoh-imaging.co.jp/resources/english/products/gr-4/ex/img/ex-pic01.jpg",
+      "caption": null,
+      "createdAt": "2026-02-10T02:00:00.000Z",
+      "durationSeconds": 5
+    },
+    {
+      "id": 4,
+      "user": {
+        "id": 2,
+        "username": "longblack.co",
+        "profileImageUrl": ""
+      },
+      "imageUrl": "https://3.img-dpreview.com/files/p/TS600x600~sample_galleries/0724895971/0009166108.jpg",
+      "caption": null,
+      "createdAt": "2026-02-10T03:00:00.000Z",
+      "durationSeconds": 5
+    },
+    {
+      "id": 5,
+      "user": {
+        "id": 3,
+        "username": "techcrunch",
+        "profileImageUrl": ""
+      },
+      "imageUrl": "",
+      "caption": "Breaking Tech News\nStartup raises $100M",
+      "createdAt": "2026-02-10T04:00:00.000Z",
+      "durationSeconds": 5
+    }
+  ]
+}
